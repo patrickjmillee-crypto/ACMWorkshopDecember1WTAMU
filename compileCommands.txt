@@ -1,0 +1,12 @@
+Windows:
+gcc main.c -lraylib -lopengl32 -lgdi32 -lwinmm -o game.exe
+
+Linux:
+gcc main.c -lraylib -o game && ./game
+
+MacOS:
+clang main.c -o game \
+  -I$(brew --prefix raylib)/include \
+  -L$(brew --prefix raylib)/lib \
+  -lraylib \
+  -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo && ./game
