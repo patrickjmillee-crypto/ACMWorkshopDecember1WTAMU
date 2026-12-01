@@ -24,3 +24,15 @@ clang main.c -o game -I/opt/local/include -L/opt/local/lib -lraylib -framework O
 
 MacOS BREW Run compile command:
 clang main.c -o game -I/opt/homebrew/include -L/opt/homebrew/lib -lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo && ./game
+
+Xcode command tools install (MAC) : 
+xcode-select --install
+
+PKG install (This allows for Brew to automatically install packages appropiatly):
+brew install pkg-config
+
+if none of the compile commands work above:
+clang main.c -o game $(pkg-config --libs --cflags raylib)
+
+
+
