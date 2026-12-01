@@ -10,3 +10,17 @@ clang main.c -o game \
   -L$(brew --prefix raylib)/lib \
   -lraylib \
   -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo && ./game
+
+Mac install raylib command:
+
+BREW:
+brew install raylib
+
+MACPORT:
+sudo port install raylib
+
+MacOS MACPORT Run compile command:
+clang main.c -o game -I/opt/local/include -L/opt/local/lib -lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo && ./game
+
+MacOS BREW Run compile command:
+clang main.c -o game -I/opt/homebrew/include -L/opt/homebrew/lib -lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo && ./game
